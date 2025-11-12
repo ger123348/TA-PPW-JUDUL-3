@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moonton - Innovating Beyond Gaming</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-100 bg-gray-900">
+  <header class="fixed w-full bg-gray-900/90 backdrop-blur-md z-50 shadow-lg">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-400">MOONTON</h1>
+      <ul class="hidden md:flex space-x-8 text-gray-200">
+        <li><a href="#home" class="hover:text-blue-400">Beranda</a></li>
+        <li><a href="#features" class="hover:text-blue-400">Fitur</a></li>
+        <li><a href="#games" class="hover:text-blue-400">Game</a></li>
+        <li><a href="#about" class="hover:text-blue-400">Tentang</a></li>
+        <li><a href="#contact" class="hover:text-blue-400">Kontak</a></li>
+      </ul>
+      <button class="md:hidden text-3xl text-gray-200" id="menu-btn"><i class="ri-menu-line"></i></button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="hidden bg-gray-800 md:hidden" id="mobile-menu">
+      <ul class="flex flex-col items-center space-y-4 py-4">
+        <li><a href="#home" class="hover:text-blue-400">Beranda</a></li>
+        <li><a href="#features" class="hover:text-blue-400">Fitur</a></li>
+        <li><a href="#games" class="hover:text-blue-400">Game</a></li>
+        <li><a href="#about" class="hover:text-blue-400">Tentang</a></li>
+        <li><a href="#contact" class="hover:text-blue-400">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="pt-32 pb-20 bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-extrabold mb-4 text-white">
+        Membangun Dunia Hiburan Digital
+      </h2>
+      <p class="text-lg md:text-xl mb-6 text-gray-200">
+        Moonton menciptakan pengalaman gaming yang menginspirasi jutaan pemain di seluruh dunia.
+      </p>
+      <a href="#contact" class="bg-white text-blue-700 font-semibold px-6 py-3 rounded-full hover:bg-gray-200 transition">
+        Bergabung Bersama Kami
+      </a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-20 bg-gray-800 text-center">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-12 text-white">Fitur dan Keunggulan Kami</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-gray-900 rounded-xl shadow-lg p-6 hover:shadow-blue-500/40 transition">
+          <div class="text-blue-400 text-5xl mb-4"><i class="ri-gamepad-line"></i></div>
+          <h4 class="font-semibold text-xl mb-2">Game Kelas Dunia</h4>
+          <p class="text-gray-400">Mengembangkan game global seperti Mobile Legends yang menghadirkan komunitas besar dan kompetitif.</p>
+        </div>
+        <div class="bg-gray-900 rounded-xl shadow-lg p-6 hover:shadow-blue-500/40 transition">
+          <div class="text-blue-400 text-5xl mb-4"><i class="ri-global-line"></i></div>
+          <h4 class="font-semibold text-xl mb-2">Komunitas Global</h4>
+          <p class="text-gray-400">Menjangkau lebih dari 100 negara dengan turnamen esports internasional dan komunitas aktif.</p>
+        </div>
+        <div class="bg-gray-900 rounded-xl shadow-lg p-6 hover:shadow-blue-500/40 transition">
+          <div class="text-blue-400 text-5xl mb-4"><i class="ri-rocket-line"></i></div>
+          <h4 class="font-semibold text-xl mb-2">Inovasi Teknologi</h4>
+          <p class="text-gray-400">Menerapkan AI, cloud, dan sistem matchmaking pintar untuk pengalaman bermain yang optimal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMES SECTION -->
+  <section id="games" class="py-20 bg-gray-900 text-center">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-12 text-white">Game Unggulan Moonton</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Game 1 -->
+        <div class="bg-gray-800 rounded-xl shadow-lg p-6 hover:shadow-blue-500/40 transition">
+          <img src="ml.png" 
+               alt="Mobile Legends" class="w-32 mx-auto mb-4">
+          <h4 class="text-xl font-semibold text-blue-400 mb-2">Mobile Legends: Bang Bang</h4>
+          <p class="text-gray-400">MOBA paling populer di Asia dengan jutaan pemain aktif setiap hari dan ekosistem esports global.</p>
+        </div>
+        <!-- Game 2 -->
+        <div class="bg-gray-800 rounded-xl shadow-lg p-6 hover:shadow-blue-500/40 transition">
+          <img src="mcgg.png" 
+               alt="Magic Chess: GoGo" class="w-32 mx-auto mb-4 rounded-md">
+          <h4 class="text-xl font-semibold text-blue-400 mb-2">Magic Chess: GoGo</h4>
+          <p class="text-gray-400">Mode strategi otomatis dari MLBB, menghadirkan pengalaman catur hero seru dengan berbagai sinergi dan formasi unik.</p>
+        </div>
+        <!-- Game 3 -->
+        <div class="bg-gray-800 rounded-xl shadow-lg p-6 hover:shadow-blue-500/40 transition">
+          <img src="ml_adventure.png" 
+               alt="Mobile Legends Adventure" class="w-32 mx-auto mb-4 rounded-md">
+          <h4 class="text-xl font-semibold text-blue-400 mb-2">Mobile Legends: Adventure</h4>
+          <p class="text-gray-400">Game idle RPG dengan karakter dari MLBB yang dikemas dalam cerita baru dan gameplay santai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 bg-gray-900">
+    <div class="container mx-auto px-6 md:flex items-center gap-12">
+      <div class="md:w-1/2">
+        <img src="moonton.svg" 
+             alt="Moonton Logo" class="rounded-lg shadow-lg bg-blue-900 p-4 mx-auto md:mx-0">
+      </div>
+      <div class="md:w-1/2 mt-8 md:mt-0 text-center md:text-left">
+        <h3 class="text-3xl font-bold mb-4 text-white">Tentang Moonton</h3>
+        <p class="text-gray-400 mb-4">
+          Didirikan pada tahun 2014, Moonton adalah perusahaan teknologi yang fokus pada pengembangan game mobile berkualitas tinggi.
+          Dengan produk utamanya, <strong>Mobile Legends: Bang Bang</strong>, Moonton telah menjadi salah satu pengembang game paling berpengaruh di Asia.
+        </p>
+        <p class="text-gray-400">
+          Kami berkomitmen untuk mendorong batas kreativitas, memperkuat komunitas pemain global, dan menghadirkan hiburan digital yang inovatif untuk semua kalangan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-gray-800">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center text-white mb-10">Hubungi Moonton</h3>
+      <form class="max-w-lg mx-auto bg-gray-900 p-8 rounded-lg shadow-lg">
+        <div class="mb-4">
+          <label class="block text-gray-300 mb-2">Nama</label>
+          <input type="text" class="w-full border border-gray-700 bg-gray-800 text-white rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Nama Anda">
+        </div>
+        <div class="mb-4">
+          <label class="block text-gray-300 mb-2">Email</label>
+          <input type="email" class="w-full border border-gray-700 bg-gray-800 text-white rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Email Anda">
+        </div>
+        <div class="mb-4">
+          <label class="block text-gray-300 mb-2">Pesan</label>
+          <textarea rows="4" class="w-full border border-gray-700 bg-gray-800 text-white rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Tulis pesan Anda..."></textarea>
+        </div>
+        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-md font-semibold hover:bg-blue-700 transition">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-400 text-center py-6 border-t border-gray-800">
+    <p>&copy; 2025 Moonton. All rights reserved.</p>
+    <div class="flex justify-center space-x-6 mt-3 text-2xl">
+      <a href="#" class="hover:text-white"><i class="ri-facebook-fill"></i></a>
+      <a href="#" class="hover:text-white"><i class="ri-instagram-line"></i></a>
+      <a href="#" class="hover:text-white"><i class="ri-linkedin-fill"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
